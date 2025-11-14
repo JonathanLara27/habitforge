@@ -1,0 +1,7 @@
+{
+  "name": "habitforge",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
